@@ -30,32 +30,90 @@
 
 
 
-def highest_mark(marks):
-    return max(marks)
+## trying string methods
 
-marks = [20,100,70 ,80]
-print(highest_mark(marks))
+# word = "Hello world !!"
+# print(word.capitalize())
+# print(word.lower())
+# print(word.upper())
+# print(word.find("world",0,5))
+# print(word.startswith("world",6))
+# print(word.split())
+# print(word.format(name="alice", age =30))
 
-class cars:
-    def __init__(self, name, price, location):
-        self.name = name
-        self.price = price
-        self.location = location
+ 
 
-    def setName(self):
-        print(self.location)
-        print(self.location)
+ ## week 2 class 1 greeting by name 
 
-    def anotherfunct(self, message, date):
-        print(f"The function is working with class {self.name} and a good {message} and a date {date}")
 
-cars1 = cars("Mazda", 20000, "Auckland")
-print(cars1.location)
+def greet():
+    full_name = input('Enter the full name ::')
+    splitter = full_name.split()
+    print(splitter)
+    first_name = splitter[0].capitalize()
+    last_name = splitter[1].capitalize()
+    first_name.capitalize()
 
-cars2 = cars("Audi", 20000000, "wellington")
-print(cars2.price)
+    print(f"Hello {first_name} {last_name}")
 
-cars1.setName()
-cars1.anotherfunct("great day ", 28)
+greet()
+    
 
+
+
+
+
+
+
+
+
+
+
+# def highest_mark(marks):
+#     return max(marks)
+
+# marks = [20,100,70 ,80]
+# print(highest_mark(marks))
+
+# class cars:
+#     def __init__(self, name, price, location):
+#         self.name = name
+#         self.price = price
+#         self.location = location
+
+#     def setName(self):
+#         print(self.location)
+#         print(self.location)
+
+#     def anotherfunct(self, message, date):
+#         print(f"The function is working with class {self.name} and a good {message} and a date {date}")
+
+# cars1 = cars("Mazda", 20000, "Auckland")
+# print(cars1.location)
+
+# cars2 = cars("Audi", 20000000, "wellington")
+# print(cars2.price)
+
+# cars1.setName()
+# cars1.anotherfunct("great day ", 28)
+
+
+# ## python inheritance with parent and chhild class
+
+# class Parent:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+
+#     def printName(self):
+#         print(f"The name of my parent is :{self.name} and his age is {self.age}")
+# object1 = Parent('B', 43)
+# object1.printName()
+
+
+# class Child(Parent):
+#     pass
+
+# object2 = Child('I', 43)
+# object2.printName()
 
