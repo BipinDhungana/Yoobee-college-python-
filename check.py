@@ -1,3 +1,21 @@
+
+
+## taskk  or can be done with sliced text...
+
+def greet():
+    full_name = input('Enter the full name ::')
+    splitted_text = full_name.split()
+    print(splitted_text)
+    first_name = splitted_text[0].capitalize()
+    last_name = splitted_text[1].capitalize()
+    first_name.capitalize()
+
+    print(f"Hello {first_name} {last_name} !! How are you ...")
+
+greet()
+
+
+
 # students = ['ram', 'shyam', 'hari', 'krishna']
 # print(students[-1])
 # print(students[-3])
@@ -46,17 +64,7 @@
  ## week 2 class 1 greeting by name 
 
 
-def greet():
-    full_name = input('Enter the full name ::')
-    splitter = full_name.split()
-    print(splitter)
-    first_name = splitter[0].capitalize()
-    last_name = splitter[1].capitalize()
-    first_name.capitalize()
 
-    print(f"Hello {first_name} {last_name}")
-
-greet()
     
 
 
