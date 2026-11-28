@@ -8,7 +8,6 @@ def greet():
     print(splitted_text)
     first_name = splitted_text[0].capitalize()
     last_name = splitted_text[1].capitalize()
-    first_name.capitalize()
 
     print(f"Hello {first_name} {last_name} !! How are you ...")
 
