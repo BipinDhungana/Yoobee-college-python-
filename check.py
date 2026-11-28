@@ -1,4 +1,4 @@
-## taskk  or can be done with sliced text...
+## taskk  or can be done with sliced text... ## week 2 class 1 greeting by name 
 
 def greet():
     full_name = input('Enter the full name ::')
