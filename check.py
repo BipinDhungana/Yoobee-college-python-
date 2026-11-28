@@ -1,5 +1,3 @@
-
-
 ## taskk  or can be done with sliced text...
 
 def greet():
