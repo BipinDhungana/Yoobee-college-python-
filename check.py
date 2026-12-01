@@ -1,15 +1,16 @@
 ## taskk  or can be done with sliced text... ## week 2 class 1 greeting by name 
+ ## week 2 class 1 greeting by name 
 
-def greet():
-    full_name = input('Enter the full name ::')
-    splitted_text = full_name.split()
-    print(splitted_text)
-    first_name = splitted_text[0].capitalize()
-    last_name = splitted_text[1].capitalize()
+# def greet():
+#     full_name = input('Enter the full name ::')
+#     splitted_text = full_name.split()
+#     print(splitted_text)
+#     first_name = splitted_text[0].capitalize()
+#     last_name = splitted_text[1].capitalize()
 
-    print(f"Hello {first_name} {last_name} !! How are you ...")
+#     print(f"Hello {first_name} {last_name} !! How are you ...")
 
-greet()
+# greet()
 
 
 
@@ -58,7 +59,7 @@ greet()
 
  
 
- ## week 2 class 1 greeting by name 
+
 
 
 
@@ -121,4 +122,28 @@ greet()
 
 # object2 = Child('I', 43)
 # object2.printName()
+
+
+
+class parent:
+    def __init__(self, name, address):
+        self.name = name 
+        self.address = address
+    def display(self):
+        print(f"Name of parent is {self.name} and his address is {self.address}")
+parent1 = parent("B", 'Kaski')
+parent2 = parent("S", 'Pokhara')
+
+parent1.display()
+parent2.display()
+
+class child(parent):
+    pass
+
+object1 = child('SD', 'pokhara kaski')
+object1.display()
+
+
+
+
 
